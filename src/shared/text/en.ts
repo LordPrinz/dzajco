@@ -39,6 +39,7 @@ export const en: SharedText = {
     toast: "Copied to the clipboard",
     failedToast: "Could not copy. Select the text and copy it by hand.",
   },
+  effects: "Seasonal effects",
   toastClose: "Close",
   savedKey: {
     title: "Management key",
