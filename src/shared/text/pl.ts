@@ -40,6 +40,7 @@ export const pl = {
     toast: "Skopiowano do schowka",
     failedToast: "Nie udało się skopiować. Zaznacz tekst i skopiuj go ręcznie.",
   },
+  effects: "Efekty sezonowe",
   toastClose: "Zamknij",
   savedKey: {
     title: "Klucz do zarządzania",
