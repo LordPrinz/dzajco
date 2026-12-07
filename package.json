@@ -41,13 +41,13 @@
     "workerd"
   ],
   "dependencies": {
-    "hono": "4.13.22",
+    "hono": "4.13.23",
     "valibot": "1.5.0",
     "leaflet": "1.9.4"
   },
   "devDependencies": {
     "@biomejs/biome": "2.6.9",
-    "@cloudflare/vitest-plugin": "1.9.2",
+    "@cloudflare/vitest-plugin": "1.10.1",
     "@lhci/cli": "0.16.1",
     "@types/bun": "1.4.5",
     "@types/leaflet": "1.9.23",
@@ -55,6 +55,6 @@
     "husky": "9.1.7",
     "typescript": "7.0.2",
     "vitest": "5.1.2",
-    "wrangler": "4.168.0"
+    "wrangler": "4.169.1"
   }
 }
