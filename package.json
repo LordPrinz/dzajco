@@ -42,19 +42,19 @@
   ],
   "dependencies": {
     "hono": "4.13.22",
-    "valibot": "1.5.0",
+    "valibot": "1.6.0",
     "leaflet": "1.9.4"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.9",
-    "@cloudflare/vitest-plugin": "1.9.2",
-    "@lhci/cli": "0.16.1",
+    "@biomejs/biome": "2.6.11",
+    "@cloudflare/vitest-plugin": "1.12.1",
+    "@lhci/cli": "0.17.0",
     "@types/bun": "1.4.5",
     "@types/leaflet": "1.9.23",
     "fast-check": "4.11.0",
     "husky": "9.1.7",
     "typescript": "7.0.2",
     "vitest": "5.1.2",
-    "wrangler": "4.168.0"
+    "wrangler": "4.175.0"
   }
 }
